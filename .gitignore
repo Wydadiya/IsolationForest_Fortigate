@@ -1,0 +1,71 @@
+# ==========================================================
+# Données brutes, fichiers intermédiaires et résultats
+# ==========================================================
+Initial_Data/
+RawData1/
+RawData2/
+data/
+data_filtered/
+exports/
+outputs/
+outputs2/
+reports/
+rapport_*/
+verification_*/
+investigate_file/
+observation_unit_analysis/
+observation_unit_analysis_v2/
+traffic_analysis_output/
+Onyva/data_filtered/
+Traffic_data/*.parquet
+Traffic_data/investigation_traffic/
+Traffic_data/verification_train_test_web/
+
+# ==========================================================
+# Extensions de données, modèles, graphiques et archives
+# ==========================================================
+*.parquet
+*.csv
+*.xlsx
+*.xls
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.rar
+*.zip
+*.7z
+*.tar
+*.gz
+*.log
+*.txt
+*.md
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.json
+
+# Exceptions utiles si tu ajoutes de la doc ou dépendances
+!README.md
+!requirements.txt
+
+# ==========================================================
+# Scripts contenant des données/IPs en dur
+# ==========================================================
+Onyva/traffic2SourceDeepDive.py
+Onyva/traffic2PatternInvestigation.py
+
+# ==========================================================
+# Python / Environnement / Système
+# ==========================================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
